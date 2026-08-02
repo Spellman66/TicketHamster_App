@@ -1,16 +1,22 @@
-# mi_app
+# Tickethamster // Sistema de Gestión y Venta de Boletos
 
-A new Flutter project.
+Tickethamster es una aplicación web orientada a la venta de entradas, diseñada para simular el flujo comercial de una tiquetera moderna: desde la selección de eventos y zonas de asientos hasta la confirmación de compras y control de disponibilidad en tiempo real.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Tecnologías y Arquitectura
 
-A few resources to get you started if this is your first Flutter project:
+* **Enfoque:** Desarrollo Full-Stack, gestión de transacciones web y control de inventarios simultáneos.
+* **Componentes Principales:**
+  * **Catálogo de Eventos:** Búsqueda, filtrado y visualización detallada de conciertos, obras o eventos deportivos.
+  * **Mapa de Asientos:** Interfaz interactiva para la selección de localidades, zonas y palcos disponibles.
+  * **Proceso de Compra (Checkout):** Simulación de pasarela de pago y emisión de boletos digitales.
+  * **Panel de Administración:** Gestión de creación de eventos, ajuste de precios y monitoreo de ventas totales.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Cómo Empezar
+
+1. Clona el repositorio en tu máquina local.
+2. Configura las variables de entorno (conexión a base de datos y credenciales de servicios).
+3. Instala las dependencias del proyecto e inicia el servidor de desarrollo local para explorar la plataforma.
